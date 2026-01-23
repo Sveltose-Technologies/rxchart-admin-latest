@@ -1,0 +1,2 @@
+(this["webpackJsonpvuexy-react-admin-dashboard"]=this["webpackJsonpvuexy-react-admin-dashboard"]||[]).push([[403],{1997:function(e,a,t){"use strict";t.r(a);var c=t(0),n=t.n(c),l=t(1357);a.default=()=>{const[e,a]=Object(c.useState)(!0),t={EndCall:()=>a(!1)};return e?n.a.createElement("div",{style:{display:"flex",width:"80vw",height:"80vh"}},n.a.createElement(l.a,{rtcProps:{appId:"61a94c26a48147f4b61c2cd32be384f0",channel:"demo",token:null},callbacks:t})):n.a.createElement("h3",{onClick:()=>a(!0)},"Start Call")}}}]);
+//# sourceMappingURL=403.5e8e5c1f.chunk.js.map
